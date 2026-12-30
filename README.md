@@ -8,7 +8,7 @@
 
 <p align="left">838699991109 MB Bank</p>
 
-<p align="left"><sub>vùng hư không phía trên là một năm trên github của mình. mỗi tòa nhà là một tuần, mỗi cụm cửa sổ sáng là một ngày mình có làm gì đó, ngày nào làm nhiều thì nổ. vel'koz chỉ bắn tia phân rã vào những tuần bận rộn nhất.</sub></p>
+<p align="left"><sub>Vùng hư không phía trên là một năm trên github của mình. Mỗi tòa nhà là một tuần, mỗi cụm cửa sổ sáng là một ngày mình có làm gì đó, ngày nào làm nhiều thì nổ. Vel'koz chỉ bắn tia phân rã vào những tuần bận rộn nhất.</sub></p>
 
 <p align="left">
   <a href="https://www.youtube.com/@coffeemeow4761"><img src="./assets/buttons/1-youtube.svg" height="30" alt="youtube" /></a>

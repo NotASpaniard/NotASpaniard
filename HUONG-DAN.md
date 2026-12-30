@@ -20,11 +20,4 @@
 
 Sau đó hai hình này tự cập nhật mỗi 12 giờ. Nếu repo không có hoạt động trong 60 ngày, GitHub có thể tạm dừng lịch chạy. Khi đó vào tab Actions để bật lại.
 
-Theme `velkoz` thay con rắn bằng cảnh Vel'Koz bắn tia vào các ô. Các theme khác vẫn dùng con rắn.
 
-Lời giải thích nhỏ dưới phần giới thiệu tự đổi theo theme. Muốn tự viết thì thêm `"note": "..."` vào `config.json`.
-
-Tranh trong `assets/art` được tạo bằng Canva AI, riêng thành phố pixel được vẽ bằng mã trong `scripts/velkoz-city.mjs`.
-Theme `velkoz` là fan art. Vel'Koz và Liên Minh Huyền Thoại thuộc về Riot Games. Riot không tài trợ hay xác nhận trang này.
-
-Phông Phudu và Chakra Petch dùng giấy phép OFL (`assets/fonts/`). Icon lấy từ simple-icons (CC0). Logo vẫn là nhãn hiệu của chủ sở hữu.
