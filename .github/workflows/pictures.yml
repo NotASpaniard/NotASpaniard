@@ -1,0 +1,50 @@
+name: Update profile pictures
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: pictures
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#f78c5c&color_dots=#211a30,#804840,#f78c5c,#fcc068,#fff4b4
+            dist/snake-light.svg?color_snake=#f78c5c&color_dots=#ebe6ee,#fcc068,#f78c5c,#804840,#211a30
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Themes with their own grid animation (velkoz) replace the snake here
+      - name: Draw the theme's pictures
+        run: node scripts/skyline.mjs "$GITHUB_REPOSITORY_OWNER" dist/skyline.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to the output branch
+        run: |
+          mkdir publish
+          cp dist/*.svg publish/
+          cd publish
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update pictures"
+          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,18 @@
+{
+  "theme": "velkoz",
+  "username": "NotASpaniard",
+  "name": "Coldbrew",
+  "heading": "F.O.X",
+  "intro": "838699991109 MB Bank",
+  "visitorLabel": "Visitors",
+  "links": [
+    { "label": "youtube", "icon": "youtube", "url": "https://www.youtube.com/@coffeemeow4761" },
+    { "label": "facebook", "icon": "facebook", "url": "https://www.facebook.com/coldbrew909" },
+    { "label": "gmail", "icon": "gmail", "url": "mailto:dungpro909@example.com" },
+    { "label": "linkedin", "icon": "linkedin", "url": "https://www.linkedin.com/in/Coldbrew9" }
+  ],
+  "shelf": [
+    ["python", "javascript", "typescript", "react", "nodedotjs", "html5", "git", "github", "visualstudiocode"],
+    ["mysql", "postgresql", "mongodb", "docker", "flutter", "linux", "googlechrome", "figma"]
+  ]
+}
